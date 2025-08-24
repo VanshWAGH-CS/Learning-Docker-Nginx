@@ -1,0 +1,31 @@
+# Python/Django
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+
+# Django files
+db.sqlite3
+media/
+staticfiles/
+
+# Virtual environments
+venv/
+env/
+
+# Docker & MySQL
+data/
+*.sock
+*.pid
+*.cnf
+*.ibd
+*.frm
+*.MYD
+*.MYI
+
+# IDEs / system files
+.vscode/
+.idea/
+.DS_Store
